@@ -1,0 +1,12 @@
+# Configuración personal del usuario (watchlist y sonido propio)
+watchlist.json
+alert.wav
+
+# Python
+__pycache__/
+*.pyc
+
+# Artefactos de PyInstaller
+build/
+dist/
+*.spec
