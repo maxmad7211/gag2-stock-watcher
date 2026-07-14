@@ -74,6 +74,7 @@ CATALOG = {
         ("Pomegranate", "🔴", "Mythic"), ("Venom Spitter", "🕷️", "Mythic"),
         ("Venus Fly Trap", "🪰", "Mythic"), ("Dragon's Breath", "🔥", "Super"),
         ("Hypno Bloom", "🌀", "Super"), ("Moon Bloom", "🌙", "Super"),
+        ("Star Fruit", "⭐", "Super"), ("Sun Bloom", "🌞", "Super"),
     ],
     "gear": [
         ("Common Watering Can", "🪣", "Common"), ("Common Sprinkler", "💦", "Common"),
